@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Crush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <div class="score-section">
+                <div class="score">
+                    <span class="score-label">Score</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="moves">
+                    <span class="moves-label">Moves</span>
+                    <span id="moves">30</span>
+                </div>
+                <div class="level">
+                    <span class="level-label">Level</span>
+                    <span id="level">1</span>
+                </div>
+            </div>
+            <div class="target-section">
+                <div class="target">
+                    <span class="target-label">Target</span>
+                    <span id="target">5000</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="game-board-container">
+            <div id="gameBoard" class="game-board"></div>
+        </div>
+        
+        <div class="game-controls">
+            <button id="hintBtn" class="control-btn">💡 Hint</button>
+            <button id="shuffleBtn" class="control-btn">🔀 Shuffle</button>
+            <button id="pauseBtn" class="control-btn">⏸️ Pause</button>
+        </div>
+        
+        <div id="gameOverModal" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="gameOverTitle">Game Over!</h2>
+                <p id="gameOverMessage">Better luck next time!</p>
+                <div class="final-score">
+                    <span>Final Score: </span>
+                    <span id="finalScore">0</span>
+                </div>
+                <button id="restartBtn" class="restart-btn">Play Again</button>
+            </div>
+        </div>
+        
+        <div id="levelCompleteModal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Level Complete! 🎉</h2>
+                <p>Congratulations! You've reached the target!</p>
+                <div class="final-score">
+                    <span>Score: </span>
+                    <span id="levelScore">0</span>
+                </div>
+                <button id="nextLevelBtn" class="next-level-btn">Next Level</button>
+            </div>
+        </div>
+        
+        <div id="pauseModal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Game Paused</h2>
+                <p>Take a break and come back when you're ready!</p>
+                <button id="resumeBtn" class="resume-btn">Resume</button>
+                <button id="mainMenuBtn" class="main-menu-btn">Main Menu</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
