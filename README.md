@@ -147,4 +147,3 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Enjoy playing Candy Crush! 🍭**
 
-Made with ❤️ by [thamothara7](https://github.com/thamothara7)
