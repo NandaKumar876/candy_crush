@@ -146,4 +146,5 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 **Enjoy playing Candy Crush! 🍭**
+made by nanda kumar
 
